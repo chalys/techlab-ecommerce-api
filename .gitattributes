@@ -1,0 +1,10 @@
+# Scripts de Windows deben mantener CRLF
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Scripts de Unix deben mantener LF
+mvnw text eol=lf
+*.sh text eol=lf
+
+# Normalizar el resto
+* text=auto
